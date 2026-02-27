@@ -1,0 +1,15 @@
+{
+  "name": "win-pass-me-worker",
+  "version": "1.0.0",
+  "description": "Fake partners site for demonstrations only",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "deploy": "wrangler publish"
+  },
+  "dependencies": {
+    "hono": "^4.10.1",
+    "openid-client": "^6.8.1"
+  }
+}

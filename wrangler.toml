@@ -1,0 +1,24 @@
+name = "winpass-me"
+main = "src/index.ts"
+compatibility_date = "2024-09-01"
+
+[vars]
+CLIENT_ID = "winpass-partner-id"
+ISSUER_URL = "https://winpass.dev/oidc"
+REDIRECT_URI = "https://<partnersite_url_here>/callback"
+SESSION_SECRET = "<SESSION_SECRET>"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "<id>"
+preview_id = "<preview_id>"
+
+[observability]
+enabled = false
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+persist = true
+invocation_logs = true
