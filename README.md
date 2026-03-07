@@ -1,4 +1,4 @@
-# Partner Example
+# Winpass Partner Example
 
 This is a Cloudflare Worker that demonstrates how a partner site can integrate with the Winpass identity provider using the [Hono](https://hono.dev/) framework and `openid-client`.  
 It renders a mock partner portal that lists promotional bonuses and pulls KYC details for the logged-in user after a successful OpenID Connect flow.
